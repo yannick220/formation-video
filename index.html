@@ -43,7 +43,7 @@ button, .choice, #menu button {text-align:center;} .choice {align-items:center;}
 #slide.analysis-slide .brief-layout .doclead{white-space:pre-line;font-size:30px!important;line-height:1.28;margin:0}
 #slide:not(.opening) .yellowpanel .doclead{font-size:34px!important;line-height:1.3}
 #slide.analysis-slide .brief-layout .doclead{font-size:30px!important}
-#slide.shooting-slide .picture.vector img{width:100%;height:100%;padding:0}
+#slide.shooting-slide .picture.vector img{width:72%;height:72%;padding:0}
 </style><style id="uniform-panels">
 #slide{--panel-height:500px;--fluogreen:#baff00}
 #slide:not(.opening) .main.withpic,#slide:not(.opening) .main.withpic:has(.fulltable),#slide:not(.opening) .main.withpic:has(.writing-panel){height:var(--panel-height);max-height:var(--panel-height);flex:0 0 var(--panel-height);align-items:stretch}
@@ -230,7 +230,7 @@ ${phases.map(ph=>`<div class="recap-phase-row"><span class="recap-phase-tag">${e
 <button class="recap-pdf" onclick="downloadRecapPdf()">⬇ Télécharger en PDF</button>
 </div>`}
 function downloadRecapPdf(){document.body.classList.add('print-recap');window.print();setTimeout(()=>document.body.classList.remove('print-recap'),600)}
-function reperagePanel(k){if(k==null)return '<div class="repere-single"><div class="repere-img"><img src="'+assets['pizzint.svg']+'" alt="Décor"></div></div>';if(k===2)return '<div class="repere-single"><div class="repere-img"><img src="'+assets['fondvert.svg']+'" alt="Tournage sur fond vert"></div></div>';let src=subChoice===0?assets['pizzint.svg']:assets['decorext.svg'],alt=subChoice===0?'Décor intérieur':'Décor extérieur';return '<div class="repere-single"><div class="repere-img"><img src="'+src+'" alt="'+alt+'"></div><div class="repere-subbtns"><button class="repere-subbtn'+(subChoice===0?' on':'')+'" onclick="setSubChoice(0)">Intérieur</button><button class="repere-subbtn'+(subChoice===1?' on':'')+'" onclick="setSubChoice(1)">Extérieur</button></div></div>';}
+function reperagePanel(k){if(k==null)return '<div class="repere-single"><div class="repere-img"><img src="'+assets['pizzint.svg']+'" alt="Décor"></div></div>';if(k===2)return '<div class="repere-single"><div class="repere-img"><img src="'+assets['fondvert.svg']+'" alt="Tournage sur fond vert"></div></div>';let src=subChoice===0?assets['pizzint.svg']:assets['decorext.svg'],alt=subChoice===0?'Décor intérieur':'Décor extérieur';return '<div class="repere-single"><div class="repere-img"><img src="'+src+'" alt="'+alt+'"></div><div class="rules-subchoices"><button class="choice'+(subChoice===0?' on':'')+'" onclick="setSubChoice(0)"><strong>Intérieur</strong></button><button class="choice'+(subChoice===1?' on':'')+'" onclick="setSubChoice(1)"><strong>Extérieur</strong></button></div></div>';}
 function card(inner){return `<div class="docpanel">${inner}</div>`}
 function teamPanel(){
   let idx=state[i];
