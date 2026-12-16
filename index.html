@@ -311,7 +311,7 @@ if(s.kind==='composition')return '<div class="main withpic">'+compoTextPanel()+c
 if(s.kind==='recap')return recapPanel();
 if(s.kind==='rules'){
 let k=state[i];
-if(k==null)return '<div class="main withpic"><div class="rules-left">'+choiceButtons(s.items)+'<div class="demo-caption rules-caption empty"></div></div>'+panoramaStart()+'</div>';
+if(k==null)return '<div class="main withpic"><div class="rules-left">'+choiceButtons(s.items)+'<div class="demo-caption rules-caption empty"></div></div>'+demoPanel(s,panoramaStart())+'</div>';
 let sub=subChoice,cap,visual,labels;
 if(k===0){
 ruleCross=sub===1;
